@@ -1,0 +1,82 @@
+Sidebar :
+	Logo
+	Dashboard dengan icon (akan saya singkat di(dengan icon)
+	account di
+	budget di
+	calculator di
+	settings di
+
+
+
+Main Content:
+header:
+
+	left content:
+
+		Welcome text cont: welcome back {nama} or Good Morning {nama}!
+		right content: 
+			Profile:
+				nama
+				foto profile
+			icon notifikasi
+			search bar: search text, icon search
+
+
+Main Dashboard: (Horizontal AutoLayout)
+	Top Widget: (Horizontal autolayout)
+	Wallet Content:
+		Balance card:
+			Title:
+				Balance Text
+				Hover:
+					Balance Logo (bank,etc)
+					Balance Name
+					Chevron Icon
+			Balance Content:
+				Balance Amount
+				Eyes icon (for hide amount)
+			Growth Content:
+				Percentage:
+					Percent Amount
+					Percent Icon (based percent minus or not)
+					*note: percentage bgcolor baed percent minus or not
+	Income and Expense Content: 
+		Income Card:
+			Title:
+				Income Icon
+				Income text	
+			Amount Content:
+				Income Amount
+				Percentage (same with growth content)
+		Expense Card (same as income card)
+Central WIdget:
+	Graphic Content:
+		Title:
+			Cashflow Text
+			Legend Content:
+				Income Legend (with Green rectangle)
+				Expanse Legend (with Red rectangle)
+			Segmen Control (Weeks, Month, Year)
+		Main Graph:
+			Income Graph:
+				Y Axis Content:
+					Amount (Ascending Horizontal)
+					Dash line
+				Bar Chart:
+					Randomize 12 Bar height
+			Expense Graph:
+				Y Axis Content:
+					Amount (Descending Horizontal)
+					Dashline
+				Bar Chart:
+					Randomize 12 Bar height
+			
+
+	
+		
+			
+
+				
+			
+		
+
