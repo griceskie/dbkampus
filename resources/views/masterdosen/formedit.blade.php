@@ -5,7 +5,7 @@
 <div class="row p-5">
     <div class="col-lg-12">
         <h1 class="page-header">Edit Data Dosen</h1>
-        @foreach($datadosen as $p)
+        @foreach($datadsn as $p)
         <form action="{{url('updatedosen')}}" method="POST">
             @csrf
             <div class="form-group mb-3">

@@ -6,5 +6,5 @@ use Illuminate\Database\Eloquent\Model;
 
 class dosen extends Model
 {
-    //
+    protected $fillable = ['nidn', 'nama', 'prodi'];
 }
